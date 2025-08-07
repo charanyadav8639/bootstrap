@@ -1,0 +1,25 @@
+doctype html
+html
+  head
+    title= message
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        padding: 40px;
+        background-color: #f4f4f4;
+      }
+      h1 {
+        color: #c00;
+      }
+      pre {
+        background: #eee;
+        padding: 10px;
+        overflow-x: auto;
+      }
+  body
+    h1= message
+    h2= error.status
+
+    if error.stack
+      h3 Stack Trace
+      pre= error.stack
